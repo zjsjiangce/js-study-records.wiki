@@ -6,10 +6,14 @@ var r1,r2,m;
     m=Math.pow(10,Math.max(r1,r2))   
     return (arg1*m+arg2*m)/m   
 }
+
+
 //减法
 function sub(arg1,arg2){
     return add(arg1,-arg2)
 }
+
+
 //乘法
 function mul(arg1,arg2){
 var m=0,s1=arg1.toString(),s2=arg2.toString();   
@@ -17,6 +21,8 @@ var m=0,s1=arg1.toString(),s2=arg2.toString();
     try{m+=s2.split(".")[1].length}catch(e){}   
     return Number(s1.replace(".",""))*Number(s2.replace(".",""))/Math.pow(10,m)   
 }
+
+
 //除法  
 function div(arg1,arg2){
 var t1=0,t2=0,r1,r2;   
