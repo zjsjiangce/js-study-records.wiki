@@ -34,3 +34,27 @@ var t1=0,t2=0,r1,r2;
         return (r1/r2)*pow(10,t2-t1);   
     }   
 }
+//四舍五入保留n位小数
+function reserve_decimal(number,n){
+    var getNumber,
+        digitLength,
+        reserveDigit,
+        judgeDigit,
+        initNumber=number.toString().split(".")[0],
+        decimalNumber=number.toString().split(".")[1];
+    try{digitLength=number.toString().split(".")[1].length}catch(e){}
+    if(n<=digitLength&&n>0){
+        reserveDigit=decimalNumber.slice(0,n);
+        judgeDigit=decimalNumber.slice(n,n+1);
+        if(Number(judgeDigit)>4){
+            reserveDigit=Number(reserveDigit)+1;
+            getNumber=Number(initNumber+'.'+reserveDigit);
+        }else{
+            reserveDigit=Number(reserveDigit);
+            getNumber=Number(initNumber+'.'+reserveDigit);
+        }
+        return getNumber
+    }else{
+        return number
+    }
+}
