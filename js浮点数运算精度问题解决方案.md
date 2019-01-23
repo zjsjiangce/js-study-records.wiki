@@ -34,6 +34,7 @@ var t1=0,t2=0,r1,r2;
         return (r1/r2)*pow(10,t2-t1);   
     }   
 }
+
 //四舍五入保留n位小数
 function reserve_decimal(number,n){
     var getNumber,
