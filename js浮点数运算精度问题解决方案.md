@@ -35,7 +35,7 @@ var t1=0,t2=0,r1,r2;
     }   
 }
 
-//四舍五入保留n位小数
+//四舍五入保留n位小数(n=0,四舍五入取整)
 
 function reserve_decimal(number,n){
     var getNumber,
@@ -54,6 +54,14 @@ function reserve_decimal(number,n){
         }else{
             reserveDigit=Number(reserveDigit);
             getNumber=Number(initNumber+'.'+reserveDigit);
+        }
+        return getNumber
+    }else if(n<=digitLength&&n==0){
+        judgeDigit=decimalNumber.slice(0,1);
+        if(Number(judgeDigit)>4){
+            getNumber=Number(initNumber)+1;
+        }else{
+            getNumber=Number(initNumber);
         }
         return getNumber
     }else{
