@@ -1,0 +1,21 @@
+1.组件传值
+2.插槽
+3.vuex
+4.自定义过滤器
+5.自定义指令
+6.自建组件 v-module绑定一个值
+7.watch怎么样监听对象
+8.路由嵌套
+9.mixin是什么
+10.组件是怎么样继承
+11.keep-alive组件的作用
+12.$nextTick有什么用
+13.vue的key值有什么用
+14.vue组件data为什么是个函数
+15.插槽的新语法
+16.vue3新内容
+16.typescript
+17.vue插件
+18.vue的render和template有什么区别
+19.provider和inject有什么用，什么场景会用
+20.怎么样在父组件直接调用自组件的方法
